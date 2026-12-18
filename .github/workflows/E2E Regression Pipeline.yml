@@ -28,14 +28,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+          cache: maven
 
       - name: Verify Java Version
         run: java --version
-
-      - name: Setup Maven Action
-        uses: s4u/setup-maven-action@v1.18.0
-        with:
-          maven-version: 3.9.9
 
       - name: Running Tests
         run: mvn -Dtest="${TARGET}" -DexecutionType="LocalHeadless" -DbrowserType="Chrome" clean test
@@ -59,15 +55,11 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '25'
+          java-version: '21'
+          cache: maven
 
       - name: Verify Java Version
         run: java --version
-
-      - name: Setup Maven Action
-        uses: s4u/setup-maven-action@v1.18.0
-        with:
-          maven-version: 3.9.9
 
       - name: Running Tests
         run: mvn -Dtest="${TARGET}" -DexecutionType="LocalHeadless" -DbrowserType="Edge" clean test
