@@ -3,10 +3,10 @@ name: E2E Regression
 on:
   push:
     branches:
-      - master
+      - main
   pull_request:
     branches:
-      - master
+      - main
   schedule:
     - cron: '00 15 * * *'
   workflow_dispatch:
@@ -41,12 +41,11 @@ jobs:
         run: mvn -Dtest="${TARGET}" -DexecutionType="LocalHeadless" -DbrowserType="Chrome" clean test
 
       - name: Upload Test Results
-        uses: actions/upload-artifact@v7
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-            name: Chrome_Linux_Report
-            path: "test-outputs/reports/*.html"
-
-
+          name: Chrome_Linux_Report
+          path: "test-outputs/reports/*.html"
 
   Edge_Windows_Test:
     runs-on: windows-latest
@@ -74,7 +73,8 @@ jobs:
         run: mvn -Dtest="${TARGET}" -DexecutionType="LocalHeadless" -DbrowserType="Edge" clean test
 
       - name: Upload Test Results
-        uses: actions/upload-artifact@v7
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: Edge_Windows_Report
           path: "test-outputs/reports/*.html"
