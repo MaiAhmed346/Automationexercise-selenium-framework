@@ -43,7 +43,7 @@ public class ProductsPage {
 
     // Click the 'Add to cart' button INSIDE the hover overlay
     private By addToCartButton(String productName) {
-        return By.xpath("//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a");
+        return By.xpath("//div[@class='overlay-content']/p[.='\" + productName + \"']/following-sibling::a");
     }
 
 
