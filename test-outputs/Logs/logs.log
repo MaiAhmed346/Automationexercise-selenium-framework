@@ -1,399 +1,285 @@
-[INFO] - [19-12-2026 16:36:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories cleared
-[INFO] - [19-12-2026 16:36:22] [main] [com.automationexercise.FileUtils] - Created directory: test-outputs/screenshots/
-[INFO] - [19-12-2026 16:36:22] [main] [com.automationexercise.FileUtils] - Created directory: G:\Practical Testing\automationexercise-selenium-framework/screenshots
-[INFO] - [19-12-2026 16:36:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories created
-[INFO] - [19-12-2026 16:36:23] [main] [com.automationexercise.customelisteners.TestNGListeners] - Properties file loaded
-[INFO] - [19-12-2026 16:36:29] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables have been set
-[INFO] - [19-12-2026 16:36:29] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries ready (version 2.29.0)
-[INFO] - [19-12-2026 16:36:29] [main] [com.automationexercise.customelisteners.TestNGListeners] - Environment variable set
-[INFO] - [19-12-2026 16:36:38] [main] [org.testng.internal.Utils] - [TestNG] Running:
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories cleared
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.FileUtils] - Created directory: test-outputs/screenshots/
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.FileUtils] - Created directory: G:\Practical Testing\automationexercise-selenium-framework/screenshots
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories created
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Properties file loaded
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables have been set
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries ready (version 2.29.0)
+[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Environment variable set
+[INFO] - [19-12-2026 16:52:52] [main] [org.testng.internal.Utils] - [TestNG] Running:
   C:\Users\HP\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
 
-[DEBUG] - [19-12-2026 16:36:39] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
-[INFO] - [19-12-2026 16:36:39] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:36:39] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:36:47] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:36:47] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleFemale']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
-[DEBUG] - [19-12-2026 16:36:48] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['phone']
-[INFO] - [19-12-2026 16:36:52] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@556a6320
-[INFO] - [19-12-2026 16:36:55] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:37:01] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountpassed
-[INFO] - [19-12-2026 16:37:01] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
-[INFO] - [19-12-2026 16:37:03] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:37:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797687399845@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:37:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:37:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:37:15] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-teast
-[INFO] - [19-12-2026 16:37:15] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-teast
-[INFO] - [19-12-2026 16:37:20] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:37:32] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountpassed
-[INFO] - [19-12-2026 16:37:32] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
-[INFO] - [19-12-2026 16:37:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[ERROR] - [19-12-2026 16:37:46] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [8823be101bdd91c781490162d5ef007a, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 45008, ms:edgeOptions: {debuggerAddress: localhost:61198}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61198/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8823be101bdd91c781490162d5ef007a
-[INFO] - [19-12-2026 16:37:50] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:37:53] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartfailed
-[INFO] - [19-12-2026 16:37:54] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
-[INFO] - [19-12-2026 16:37:55] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:37:55] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutskipped
-[INFO] - [19-12-2026 16:37:55] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
-[INFO] - [19-12-2026 16:37:56] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:37:57] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCskipped
-[INFO] - [19-12-2026 16:38:29] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:38:29] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:38:52] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:38:53] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
-[INFO] - [19-12-2026 16:38:55] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@3dbf3bc
-[INFO] - [19-12-2026 16:38:58] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:39:01] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountpassed
-[INFO] - [19-12-2026 16:39:01] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
-[INFO] - [19-12-2026 16:39:03] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:39:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797687509238@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:39:33] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:39:48] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:39:50] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-teast
-[INFO] - [19-12-2026 16:39:50] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-teast
-[INFO] - [19-12-2026 16:40:02] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:40:05] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountpassed
-[INFO] - [19-12-2026 16:40:05] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
-[INFO] - [19-12-2026 16:40:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[ERROR] - [19-12-2026 16:40:08] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:09] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:09] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:10] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:14] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:14] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:15] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:15] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:16] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:16] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:16] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:17] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[ERROR] - [19-12-2026 16:40:17] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [f64514ab93a63de7e16180b89cacbdd0, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 18808, ms:edgeOptions: {debuggerAddress: localhost:54150}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54150/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f64514ab93a63de7e16180b89cacbdd0
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartfailed
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutskipped
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCstarted
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCskipped
-[INFO] - [19-12-2026 16:40:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
-[INFO] - [19-12-2026 16:40:19] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:40:19] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCskipped
-[INFO] - [19-12-2026 16:40:32] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:40:32] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:41:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:41:09] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
-[INFO] - [19-12-2026 16:41:16] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[ERROR] - [19-12-2026 16:41:17] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [4629faad6e30882549f94d2deae805f6, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 23888, ms:edgeOptions: {debuggerAddress: localhost:63985}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63985/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4629faad6e30882549f94d2deae805f6
-[ERROR] - [19-12-2026 16:41:18] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [4629faad6e30882549f94d2deae805f6, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 23888, ms:edgeOptions: {debuggerAddress: localhost:63985}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63985/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4629faad6e30882549f94d2deae805f6
-[ERROR] - [19-12-2026 16:41:18] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [4629faad6e30882549f94d2deae805f6, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 23888, ms:edgeOptions: {debuggerAddress: localhost:63985}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63985/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4629faad6e30882549f94d2deae805f6
-[ERROR] - [19-12-2026 16:41:25] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [4629faad6e30882549f94d2deae805f6, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 23888, ms:edgeOptions: {debuggerAddress: localhost:63985}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63985/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4629faad6e30882549f94d2deae805f6
-[ERROR] - [19-12-2026 16:41:33] [main] [com.automationexercise.utils.actions.ElementsActions] - HoverAndClick failed on By.xpath: //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a | InvalidSelectorException | invalid selector: Unable to locate an element with the xpath expression //div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a because of the following error:
-SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a' is not a valid XPath expression.
-  (Session info: MicrosoftEdge=159.0.4402.55)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.2'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [4629faad6e30882549f94d2deae805f6, findElement {value=//div[@class='overlay-content']/p[.=Men Tshirt]/following-sibling::a, using=xpath}]
-Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 23888, ms:edgeOptions: {debuggerAddress: localhost:63985}, msedge: {msedgedriverVersion: 159.0.4402.72 (0d5c29413492..., userDataDir: C:\Users\HP\AppData\Local\T...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63985/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4629faad6e30882549f94d2deae805f6
-[INFO] - [19-12-2026 16:41:34] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:41:38] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCfailed
-[INFO] - [19-12-2026 16:41:46] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:41:46] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:42:38] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:42:41] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCstarted
-[ERROR] - [19-12-2026 16:42:41] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
-[ERROR] - [19-12-2026 16:42:41] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
-[INFO] - [19-12-2026 16:42:54] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+[DEBUG] - [19-12-2026 16:52:52] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[INFO] - [19-12-2026 16:52:52] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:52:52] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:52:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:53:00] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleFemale']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
+[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['phone']
+[INFO] - [19-12-2026 16:53:21] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:53:25] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountfailed
+[INFO] - [19-12-2026 16:53:28] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
+[INFO] - [19-12-2026 16:53:29] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:53:30] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountskipped
+[INFO] - [19-12-2026 16:53:30] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
+[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartskipped
+[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
+[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:53:34] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutskipped
+[INFO] - [19-12-2026 16:53:34] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
+[INFO] - [19-12-2026 16:53:37] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:53:37] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCskipped
+[INFO] - [19-12-2026 16:53:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:53:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:53:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:53:44] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
+[INFO] - [19-12-2026 16:53:46] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@14d513ca
+[INFO] - [19-12-2026 16:53:47] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:53:47] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountpassed
+[INFO] - [19-12-2026 16:53:48] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
+[INFO] - [19-12-2026 16:53:49] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [19-12-2026 16:53:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688420143@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [19-12-2026 16:53:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [19-12-2026 16:54:04] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [19-12-2026 16:54:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-teast
+[INFO] - [19-12-2026 16:54:06] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-teast
+[INFO] - [19-12-2026 16:54:06] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:54:07] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountpassed
+[INFO] - [19-12-2026 16:54:07] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
+[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
+[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartpassed
+[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
+[INFO] - [19-12-2026 16:54:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_firstname address_lastname'] -Text: Mrs. Automation_firstName_ Automation_lastName_
+[INFO] - [19-12-2026 16:54:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][1] -Text: automationCOmpany
+[INFO] - [19-12-2026 16:54:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][2] -Text: automationsAdd_
+[INFO] - [19-12-2026 16:54:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][3] -Text: automationsAdd2
+[INFO] - [19-12-2026 16:54:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_city address_state_name address_postcode'] -Text: 10000 Automationcity Cairo
+[INFO] - [19-12-2026 16:54:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_country_name'] -Text: Canada
+[INFO] - [19-12-2026 16:54:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_phone'] -Text: 123456789
+[INFO] - [19-12-2026 16:54:14] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:54:15] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutpassed
+[INFO] - [19-12-2026 16:54:15] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCstarted
+[INFO] - [19-12-2026 16:54:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: a[href='/payment']
+[INFO] - [19-12-2026 16:54:25] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'AutomationCard'into element By.name: name_on_card
+[INFO] - [19-12-2026 16:54:27] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'98765745443'into element By.name: card_number
+[INFO] - [19-12-2026 16:54:28] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'456'into element By.name: cvc
+[INFO] - [19-12-2026 16:54:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'07'into element By.name: expiry_month
+[INFO] - [19-12-2026 16:54:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'2034'into element By.name: expiry_year
+[INFO] - [19-12-2026 16:54:35] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit
+[INFO] - [19-12-2026 16:54:35] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: h2 > b -Text: ORDER PLACED!
+[INFO] - [19-12-2026 16:54:36] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:54:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCpassed
+[INFO] - [19-12-2026 16:54:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
+[INFO] - [19-12-2026 16:54:39] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [19-12-2026 16:54:39] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:54:39] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCpassed
+[INFO] - [19-12-2026 16:54:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:54:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:54:51] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:54:55] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
+[INFO] - [19-12-2026 16:54:58] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:55:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
+[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
+[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
+[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
+[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
+[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:55:17] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
+[INFO] - [19-12-2026 16:55:18] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:55:18] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:55:22] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:55:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCstarted
+[ERROR] - [19-12-2026 16:55:22] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
+[ERROR] - [19-12-2026 16:55:22] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
+[INFO] - [19-12-2026 16:55:33] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
   <body>{"responseCode": 201, "message": "User created!"}</body>
 </html>
-[INFO] - [19-12-2026 16:42:56] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:43:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797687761081@gmail.comgma'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:43:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:43:11] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:43:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
-[INFO] - [19-12-2026 16:43:14] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:43:15] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:43:15] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCpassed
-[INFO] - [19-12-2026 16:43:17] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:43:17] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:43:48] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:43:49] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCstarted
-[ERROR] - [19-12-2026 16:43:49] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
-[ERROR] - [19-12-2026 16:43:49] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
-[INFO] - [19-12-2026 16:43:52] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+[INFO] - [19-12-2026 16:55:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [19-12-2026 16:55:47] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688522917@gmail.comgma'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [19-12-2026 16:55:47] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [19-12-2026 16:55:49] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [19-12-2026 16:55:49] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
+[INFO] - [19-12-2026 16:55:50] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [19-12-2026 16:55:50] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:55:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCpassed
+[INFO] - [19-12-2026 16:55:52] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:55:52] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:55:57] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:55:57] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCstarted
+[ERROR] - [19-12-2026 16:55:57] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
+[ERROR] - [19-12-2026 16:55:57] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
+[INFO] - [19-12-2026 16:55:58] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
   <body>{"responseCode": 201, "message": "User created!"}</body>
 </html>
-[INFO] - [19-12-2026 16:43:53] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:43:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797687829653@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:43:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3456'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:43:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:43:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
-[INFO] - [19-12-2026 16:43:57] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:43:58] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:43:58] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCpassed
-[INFO] - [19-12-2026 16:43:59] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:43:59] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:44:04] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:44:04] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCstarted
-[INFO] - [19-12-2026 16:44:05] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+[INFO] - [19-12-2026 16:56:00] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [19-12-2026 16:56:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688557748@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [19-12-2026 16:56:22] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3456'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [19-12-2026 16:56:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [19-12-2026 16:56:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
+[INFO] - [19-12-2026 16:56:32] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [19-12-2026 16:56:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:56:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCpassed
+[INFO] - [19-12-2026 16:56:35] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:56:35] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:56:41] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:56:42] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCstarted
+[INFO] - [19-12-2026 16:56:44] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
   <body>{"responseCode": 201, "message": "User created!"}</body>
 </html>
-[INFO] - [19-12-2026 16:44:09] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:44:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797687844373@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:44:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:44:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:44:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-test_Name
-[INFO] - [19-12-2026 16:44:12] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-test_Name
-[INFO] - [19-12-2026 16:44:13] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:44:14] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:44:14] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCpassed
-[INFO] - [19-12-2026 16:44:14] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:44:14] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:44:18] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:44:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
-[INFO] - [19-12-2026 16:44:19] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:44:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Blue Top'into element By.id: search_product
-[INFO] - [19-12-2026 16:44:24] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
-[INFO] - [19-12-2026 16:44:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Blue Top']]//div[@class='choose']//a
-[INFO] - [19-12-2026 16:44:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Blue Top
-[INFO] - [19-12-2026 16:44:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 500
-[INFO] - [19-12-2026 16:44:36] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Blue Topactual price is:Rs. 500
-[INFO] - [19-12-2026 16:44:36] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:44:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
-[INFO] - [19-12-2026 16:44:37] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:44:37] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:44:43] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:44:43] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCstarted
-[INFO] - [19-12-2026 16:44:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:44:45] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
-[INFO] - [19-12-2026 16:44:47] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
-[INFO] - [19-12-2026 16:44:49] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
-[INFO] - [19-12-2026 16:44:50] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'AutomationName'into element By.id: name
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'test@gmail.com'into element By.id: email
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Good job!'into element By.id: review
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: button-review
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: #review-section  span -Text: Thank you for your review.
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.pages.ProductDetailsPage] - actual review text is:Thank you for your review.
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:44:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCpassed
-[INFO] - [19-12-2026 16:44:52] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:44:52] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:44:56] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:44:56] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInstarted
-[INFO] - [19-12-2026 16:44:57] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:44:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
-[INFO] - [19-12-2026 16:44:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:44:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:44:58] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:44:59] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: .modal-footer >button
-[INFO] - [19-12-2026 16:44:59] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Madame Top For Women']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Madame Top For Women']]//a[contains(@class,'add-to-cart')]
-[INFO] - [19-12-2026 16:44:59] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:45:00] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:45:00] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:45:00] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:45:01] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInpassed
-[INFO] - [19-12-2026 16:45:02] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:45:02] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:45:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:45:07] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInstarted
-[INFO] - [19-12-2026 16:45:08] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:45:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
-[INFO] - [19-12-2026 16:45:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:45:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:45:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:45:09] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:45:09] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:45:10] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInpassed
-[INFO] - [19-12-2026 16:45:10] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:45:10] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:45:15] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:45:15] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductstarted
-[INFO] - [19-12-2026 16:45:16] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:45:17] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
-[INFO] - [19-12-2026 16:45:18] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
-[INFO] - [19-12-2026 16:45:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
-[INFO] - [19-12-2026 16:45:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Men Tshirt
-[INFO] - [19-12-2026 16:45:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 400
-[INFO] - [19-12-2026 16:45:19] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Men Tshirtactual price is:Rs. 400
-[INFO] - [19-12-2026 16:45:21] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:56:46] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [19-12-2026 16:56:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688602719@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [19-12-2026 16:56:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [19-12-2026 16:56:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [19-12-2026 16:56:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-test_Name
+[INFO] - [19-12-2026 16:56:56] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-test_Name
+[INFO] - [19-12-2026 16:56:57] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [19-12-2026 16:56:58] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:56:58] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCpassed
+[INFO] - [19-12-2026 16:56:59] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:56:59] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:57:02] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:57:02] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
+[INFO] - [19-12-2026 16:57:03] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:57:04] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Blue Top'into element By.id: search_product
+[INFO] - [19-12-2026 16:57:05] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
+[INFO] - [19-12-2026 16:57:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Blue Top']]//div[@class='choose']//a
+[INFO] - [19-12-2026 16:57:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Blue Top
+[INFO] - [19-12-2026 16:57:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 500
+[INFO] - [19-12-2026 16:57:10] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Blue Topactual price is:Rs. 500
+[INFO] - [19-12-2026 16:57:10] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:57:11] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
+[INFO] - [19-12-2026 16:57:13] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:57:13] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:57:17] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:57:17] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCstarted
+[INFO] - [19-12-2026 16:57:17] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:57:18] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
+[INFO] - [19-12-2026 16:57:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
+[INFO] - [19-12-2026 16:57:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
+[INFO] - [19-12-2026 16:57:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'AutomationName'into element By.id: name
+[INFO] - [19-12-2026 16:57:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'test@gmail.com'into element By.id: email
+[INFO] - [19-12-2026 16:57:22] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Good job!'into element By.id: review
+[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: button-review
+[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: #review-section  span -Text: Thank you for your review.
+[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.pages.ProductDetailsPage] - actual review text is:Thank you for your review.
+[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCpassed
+[INFO] - [19-12-2026 16:57:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:57:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:57:29] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:57:29] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInstarted
+[INFO] - [19-12-2026 16:57:30] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:57:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
+[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [19-12-2026 16:57:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: .modal-footer >button
+[INFO] - [19-12-2026 16:57:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Madame Top For Women']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Madame Top For Women']]//a[contains(@class,'add-to-cart')]
+[INFO] - [19-12-2026 16:57:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:57:33] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [19-12-2026 16:57:33] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [19-12-2026 16:57:34] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:57:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInpassed
+[INFO] - [19-12-2026 16:57:39] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:57:39] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:57:43] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:57:43] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInstarted
+[INFO] - [19-12-2026 16:57:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:57:45] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
+[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInpassed
+[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:57:52] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:57:52] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductstarted
+[INFO] - [19-12-2026 16:57:52] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [19-12-2026 16:57:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
+[INFO] - [19-12-2026 16:57:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
+[INFO] - [19-12-2026 16:58:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
+[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Men Tshirt
+[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 400
+[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Men Tshirtactual price is:Rs. 400
+[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductpassed
+[INFO] - [19-12-2026 16:58:04] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:58:04] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:58:09] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:58:09] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseValidSignUpTCstarted
+[INFO] - [19-12-2026 16:58:10] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [19-12-2026 16:58:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automation-teast'into element By.cssSelector: [data-qa="signup-name"]
+[INFO] - [19-12-2026 16:58:11] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688689447@gmail.com'into element By.cssSelector: [data-qa="signup-email"]
+[INFO] - [19-12-2026 16:58:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [19-12-2026 16:58:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.id: password
+[INFO] - [19-12-2026 16:58:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: 1from dropdownBy.id: days
+[INFO] - [19-12-2026 16:58:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: Novemberfrom dropdownBy.id: months
+[INFO] - [19-12-2026 16:58:40] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: 2000from dropdownBy.id: years
+[INFO] - [19-12-2026 16:58:43] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: newsletter
+[INFO] - [19-12-2026 16:58:45] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: optin
+[INFO] - [19-12-2026 16:58:48] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automation_firstName_'into element By.id: first_name
+[INFO] - [19-12-2026 16:58:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automation_lastName_'into element By.id: last_name
+[INFO] - [19-12-2026 16:58:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationCOmpany'into element By.id: company
+[INFO] - [19-12-2026 16:58:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationsAdd_'into element By.id: address1
+[INFO] - [19-12-2026 16:58:57] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationsAdd2'into element By.id: address2
+[INFO] - [19-12-2026 16:59:01] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: Canadafrom dropdownBy.id: country
+[INFO] - [19-12-2026 16:59:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automationcity'into element By.id: state
+[INFO] - [19-12-2026 16:59:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Cairo'into element By.id: city
+[INFO] - [19-12-2026 16:59:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'10000'into element By.id: zipcode
+[INFO] - [19-12-2026 16:59:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'123456789'into element By.id: mobile_number
+[INFO] - [19-12-2026 16:59:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
+[INFO] - [19-12-2026 16:59:14] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [19-12-2026 16:59:18] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:59:21] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseValidSignUpTCpassed
+[INFO] - [19-12-2026 16:59:23] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [19-12-2026 16:59:23] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [19-12-2026 16:59:27] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [19-12-2026 16:59:27] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyErrorMessageWhenAccountCreatedBeforestarted
+[INFO] - [19-12-2026 16:59:28] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@5a0d25ba
+[INFO] - [19-12-2026 16:59:28] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [19-12-2026 16:59:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automation-teast'into element By.cssSelector: [data-qa="signup-name"]
+[INFO] - [19-12-2026 16:59:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688767675@gmail.com'into element By.cssSelector: [data-qa="signup-email"]
+[INFO] - [19-12-2026 16:59:41] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [19-12-2026 16:59:42] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .signup-form p -Text: Email Address already exist!
+[INFO] - [19-12-2026 16:59:42] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [19-12-2026 16:59:42] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyErrorMessageWhenAccountCreatedBeforepassed
+[INFO] - [19-12-2026 16:59:49] [main] [com.automationexercise.FileUtils] - Copied directory from G:\Practical Testing\automationexercise-selenium-framework\test-outputs\full-report\history to G:\Practical Testing\automationexercise-selenium-framework\test-outputs\allure-results\history
+[INFO] - [19-12-2026 16:59:52] [main] [com.automationexercise.FileUtils] - Renaming file test-outputs\reports\index.html to test-outputs\reports\AllureReport_1797688792897.html
+[INFO] - [19-12-2026 16:59:52] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test execution finished
