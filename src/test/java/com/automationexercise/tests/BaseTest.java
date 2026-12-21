@@ -10,6 +10,8 @@ import org.testng.annotations.BeforeClass;
 public class BaseTest implements WebDriverProvider {
     protected GUIDriver driver;
     protected JsonReader testData;
+    protected JsonReader productData;
+    protected  JsonReader loginData;
 
     @BeforeClass
     public void beforeClass(){
