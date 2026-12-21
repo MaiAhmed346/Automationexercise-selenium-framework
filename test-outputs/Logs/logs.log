@@ -1,285 +1,308 @@
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories cleared
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.FileUtils] - Created directory: test-outputs/screenshots/
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.FileUtils] - Created directory: G:\Practical Testing\automationexercise-selenium-framework/screenshots
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories created
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Properties file loaded
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables have been set
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries ready (version 2.29.0)
-[INFO] - [19-12-2026 16:52:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Environment variable set
-[INFO] - [19-12-2026 16:52:52] [main] [org.testng.internal.Utils] - [TestNG] Running:
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories cleared
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.FileUtils] - Created directory: test-outputs/screenshots/
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.FileUtils] - Created directory: G:\Practical Testing\automationexercise-selenium-framework/screenshots
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.customelisteners.TestNGListeners] - Directories created
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.customelisteners.TestNGListeners] - Properties file loaded
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables have been set
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries ready (version 2.29.0)
+[INFO] - [21-12-2026 12:19:28] [main] [com.automationexercise.customelisteners.TestNGListeners] - Environment variable set
+[INFO] - [21-12-2026 12:19:29] [main] [org.testng.internal.Utils] - [TestNG] Running:
   C:\Users\HP\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
 
-[DEBUG] - [19-12-2026 16:52:52] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
-[INFO] - [19-12-2026 16:52:52] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:52:52] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:52:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:53:00] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleFemale']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
-[DEBUG] - [19-12-2026 16:53:00] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['phone']
-[INFO] - [19-12-2026 16:53:21] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:53:25] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountfailed
-[INFO] - [19-12-2026 16:53:28] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
-[INFO] - [19-12-2026 16:53:29] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:53:30] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountskipped
-[INFO] - [19-12-2026 16:53:30] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
-[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartskipped
-[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
-[INFO] - [19-12-2026 16:53:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:53:34] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutskipped
-[INFO] - [19-12-2026 16:53:34] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
-[INFO] - [19-12-2026 16:53:37] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:53:37] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCskipped
-[INFO] - [19-12-2026 16:53:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:53:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:53:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:53:44] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
-[INFO] - [19-12-2026 16:53:46] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@14d513ca
-[INFO] - [19-12-2026 16:53:47] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:53:47] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountpassed
-[INFO] - [19-12-2026 16:53:48] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
-[INFO] - [19-12-2026 16:53:49] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:53:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688420143@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:53:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:54:04] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:54:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-teast
-[INFO] - [19-12-2026 16:54:06] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-teast
-[INFO] - [19-12-2026 16:54:06] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:54:07] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountpassed
-[INFO] - [19-12-2026 16:54:07] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
-[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
-[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:54:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:54:09] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartpassed
-[INFO] - [19-12-2026 16:54:10] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
-[INFO] - [19-12-2026 16:54:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_firstname address_lastname'] -Text: Mrs. Automation_firstName_ Automation_lastName_
-[INFO] - [19-12-2026 16:54:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][1] -Text: automationCOmpany
-[INFO] - [19-12-2026 16:54:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][2] -Text: automationsAdd_
-[INFO] - [19-12-2026 16:54:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][3] -Text: automationsAdd2
-[INFO] - [19-12-2026 16:54:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_city address_state_name address_postcode'] -Text: 10000 Automationcity Cairo
-[INFO] - [19-12-2026 16:54:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_country_name'] -Text: Canada
-[INFO] - [19-12-2026 16:54:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_phone'] -Text: 123456789
-[INFO] - [19-12-2026 16:54:14] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:54:15] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutpassed
-[INFO] - [19-12-2026 16:54:15] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCstarted
-[INFO] - [19-12-2026 16:54:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: a[href='/payment']
-[INFO] - [19-12-2026 16:54:25] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'AutomationCard'into element By.name: name_on_card
-[INFO] - [19-12-2026 16:54:27] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'98765745443'into element By.name: card_number
-[INFO] - [19-12-2026 16:54:28] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'456'into element By.name: cvc
-[INFO] - [19-12-2026 16:54:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'07'into element By.name: expiry_month
-[INFO] - [19-12-2026 16:54:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'2034'into element By.name: expiry_year
-[INFO] - [19-12-2026 16:54:35] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit
-[INFO] - [19-12-2026 16:54:35] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: h2 > b -Text: ORDER PLACED!
-[INFO] - [19-12-2026 16:54:36] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:54:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCpassed
-[INFO] - [19-12-2026 16:54:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
-[INFO] - [19-12-2026 16:54:39] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:54:39] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:54:39] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCpassed
-[INFO] - [19-12-2026 16:54:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:54:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:54:51] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:54:55] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
-[INFO] - [19-12-2026 16:54:58] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:55:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
-[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:55:14] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
-[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
-[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
-[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
-[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
-[INFO] - [19-12-2026 16:55:16] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:55:17] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
-[INFO] - [19-12-2026 16:55:18] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:55:18] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:55:22] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:55:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCstarted
-[ERROR] - [19-12-2026 16:55:22] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
-[ERROR] - [19-12-2026 16:55:22] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
-[INFO] - [19-12-2026 16:55:33] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+[DEBUG] - [21-12-2026 12:19:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[INFO] - [21-12-2026 12:19:29] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:19:29] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:19:41] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:19:41] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['titleFemale']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['day']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['month']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['year']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['companyName']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address1']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['address2']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['country']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['state']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['city']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['zipcode']
+[DEBUG] - [21-12-2026 12:19:41] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['phone']
+[INFO] - [21-12-2026 12:19:44] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@1958524b
+[INFO] - [21-12-2026 12:19:45] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:19:45] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountpassed
+[INFO] - [21-12-2026 12:19:45] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
+[INFO] - [21-12-2026 12:19:48] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:19:50] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797844769699@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [21-12-2026 12:19:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [21-12-2026 12:19:57] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [21-12-2026 12:19:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-teast
+[INFO] - [21-12-2026 12:19:58] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-teast
+[INFO] - [21-12-2026 12:19:58] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:19:58] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountpassed
+[INFO] - [21-12-2026 12:19:58] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
+[INFO] - [21-12-2026 12:20:00] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:20:01] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
+[INFO] - [21-12-2026 12:20:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:20:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:20:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:20:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:20:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:20:04] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [21-12-2026 12:20:04] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [21-12-2026 12:20:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [21-12-2026 12:20:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
+[INFO] - [21-12-2026 12:20:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
+[INFO] - [21-12-2026 12:20:11] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
+[INFO] - [21-12-2026 12:20:11] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
+[INFO] - [21-12-2026 12:20:11] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:20:12] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartpassed
+[INFO] - [21-12-2026 12:20:12] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
+[INFO] - [21-12-2026 12:20:15] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_firstname address_lastname'] -Text: Mrs. Automation_firstName_ Automation_lastName_
+[INFO] - [21-12-2026 12:20:15] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][1] -Text: automationCOmpany
+[INFO] - [21-12-2026 12:20:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][2] -Text: automationsAdd_
+[INFO] - [21-12-2026 12:20:17] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][3] -Text: automationsAdd2
+[INFO] - [21-12-2026 12:20:18] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_city address_state_name address_postcode'] -Text: 10000 Automationcity Cairo
+[INFO] - [21-12-2026 12:20:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_country_name'] -Text: Canada
+[INFO] - [21-12-2026 12:20:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_phone'] -Text: 123456789
+[INFO] - [21-12-2026 12:20:21] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:20:21] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutpassed
+[INFO] - [21-12-2026 12:20:21] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
+[INFO] - [21-12-2026 12:20:23] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [21-12-2026 12:20:23] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:20:23] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCpassed
+[INFO] - [21-12-2026 12:20:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:20:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:20:37] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:20:37] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountstarted
+[INFO] - [21-12-2026 12:20:38] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@4bb644dc
+[INFO] - [21-12-2026 12:20:38] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:20:38] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseregisterNewAccountpassed
+[INFO] - [21-12-2026 12:20:38] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountstarted
+[INFO] - [21-12-2026 12:20:41] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:20:49] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797844824755@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [21-12-2026 12:20:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [21-12-2026 12:21:00] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [21-12-2026 12:21:01] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-teast
+[INFO] - [21-12-2026 12:21:01] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-teast
+[INFO] - [21-12-2026 12:21:01] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:21:02] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseloginToAccountpassed
+[INFO] - [21-12-2026 12:21:02] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartstarted
+[INFO] - [21-12-2026 12:21:04] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:21:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
+[INFO] - [21-12-2026 12:21:07] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:21:07] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:21:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [21-12-2026 12:21:08] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [21-12-2026 12:21:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [21-12-2026 12:21:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
+[INFO] - [21-12-2026 12:21:14] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
+[INFO] - [21-12-2026 12:21:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
+[INFO] - [21-12-2026 12:21:17] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
+[INFO] - [21-12-2026 12:21:18] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:21:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToCartpassed
+[INFO] - [21-12-2026 12:21:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutstarted
+[INFO] - [21-12-2026 12:21:23] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_firstname address_lastname'] -Text: Mrs. Automation_firstName_ Automation_lastName_
+[INFO] - [21-12-2026 12:21:24] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][1] -Text: automationCOmpany
+[INFO] - [21-12-2026 12:21:26] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][2] -Text: automationsAdd_
+[INFO] - [21-12-2026 12:21:26] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_address1 address_address2'][3] -Text: automationsAdd2
+[INFO] - [21-12-2026 12:21:26] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_city address_state_name address_postcode'] -Text: 10000 Automationcity Cairo
+[INFO] - [21-12-2026 12:21:26] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_country_name'] -Text: Canada
+[INFO] - [21-12-2026 12:21:26] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery']/li[@class='address_phone'] -Text: 123456789
+[INFO] - [21-12-2026 12:21:26] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:21:27] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casecheckOutpassed
+[INFO] - [21-12-2026 12:21:27] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCstarted
+[INFO] - [21-12-2026 12:21:28] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: a[href='/payment']
+[INFO] - [21-12-2026 12:21:38] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:21:38] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyPaymentTCfailed
+[INFO] - [21-12-2026 12:21:38] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCstarted
+[INFO] - [21-12-2026 12:21:38] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:21:38] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseDeleteAccountAsPostConditionTCskipped
+[INFO] - [21-12-2026 12:21:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:21:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:21:50] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:21:50] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
+[INFO] - [21-12-2026 12:21:53] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:21:57] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[@class='single-products'][.//div[@class='productinfo text-center']/p[.='Men Tshirt']] and clicked By.xpath: //div[@class='overlay-content']/p[.='Men Tshirt']/following-sibling::a
+[INFO] - [21-12-2026 12:21:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:21:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [21-12-2026 12:21:58] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [21-12-2026 12:22:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [21-12-2026 12:22:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] -Text: Men Tshirt
+[INFO] - [21-12-2026 12:22:04] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] -Text: Rs. 400
+[INFO] - [21-12-2026 12:22:05] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] -Text: 1
+[INFO] - [21-12-2026 12:22:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] -Text: Rs. 400
+[INFO] - [21-12-2026 12:22:07] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:22:07] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
+[INFO] - [21-12-2026 12:22:08] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:22:08] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:22:20] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:22:20] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCstarted
+[ERROR] - [21-12-2026 12:22:20] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
+[ERROR] - [21-12-2026 12:22:20] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
+[INFO] - [21-12-2026 12:22:22] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
   <body>{"responseCode": 201, "message": "User created!"}</body>
 </html>
-[INFO] - [19-12-2026 16:55:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:55:47] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688522917@gmail.comgma'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:55:47] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:55:49] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:55:49] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
-[INFO] - [19-12-2026 16:55:50] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:55:50] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:55:51] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCpassed
-[INFO] - [19-12-2026 16:55:52] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:55:52] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:55:57] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:55:57] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCstarted
-[ERROR] - [19-12-2026 16:55:57] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
-[ERROR] - [19-12-2026 16:55:57] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
-[INFO] - [19-12-2026 16:55:58] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+[INFO] - [21-12-2026 12:22:24] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:22:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797844940860@gmail.comgma'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [21-12-2026 12:22:33] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [21-12-2026 12:22:41] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [21-12-2026 12:22:42] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
+[INFO] - [21-12-2026 12:22:43] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [21-12-2026 12:22:43] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:22:43] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidEmailTCpassed
+[INFO] - [21-12-2026 12:22:44] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:22:44] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:22:56] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:22:56] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCstarted
+[ERROR] - [21-12-2026 12:22:56] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData firstnameNo results for path: $['firstname']
+[ERROR] - [21-12-2026 12:22:56] [main] [com.automationexercise.utils.dataReader.JsonReader] - Error getting JsonData lastnameNo results for path: $['lastname']
+[INFO] - [21-12-2026 12:22:57] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
   <body>{"responseCode": 201, "message": "User created!"}</body>
 </html>
-[INFO] - [19-12-2026 16:56:00] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:56:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688557748@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:56:22] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3456'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:56:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:56:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
-[INFO] - [19-12-2026 16:56:32] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:56:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:56:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCpassed
-[INFO] - [19-12-2026 16:56:35] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:56:35] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:56:41] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:56:42] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCstarted
-[INFO] - [19-12-2026 16:56:44] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+[INFO] - [21-12-2026 12:23:00] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:23:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797844976271@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [21-12-2026 12:23:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3456'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [21-12-2026 12:23:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [21-12-2026 12:23:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .login-form p -Text: Your email or password is incorrect!
+[INFO] - [21-12-2026 12:23:22] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [21-12-2026 12:23:22] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:23:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseinvalidLoginUsingInvalidPasswordTCpassed
+[INFO] - [21-12-2026 12:23:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:23:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:23:40] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:23:40] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCstarted
+[INFO] - [21-12-2026 12:23:41] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
   <body>{"responseCode": 201, "message": "User created!"}</body>
 </html>
-[INFO] - [19-12-2026 16:56:46] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:56:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688602719@gmail.com'into element By.cssSelector: [data-qa="login-email"]
-[INFO] - [19-12-2026 16:56:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
-[INFO] - [19-12-2026 16:56:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
-[INFO] - [19-12-2026 16:56:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-test_Name
-[INFO] - [19-12-2026 16:56:56] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-test_Name
-[INFO] - [19-12-2026 16:56:57] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:56:58] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:56:58] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCpassed
-[INFO] - [19-12-2026 16:56:59] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:56:59] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:57:02] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:57:02] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
-[INFO] - [19-12-2026 16:57:03] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:57:04] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Blue Top'into element By.id: search_product
-[INFO] - [19-12-2026 16:57:05] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
-[INFO] - [19-12-2026 16:57:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Blue Top']]//div[@class='choose']//a
-[INFO] - [19-12-2026 16:57:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Blue Top
-[INFO] - [19-12-2026 16:57:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 500
-[INFO] - [19-12-2026 16:57:10] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Blue Topactual price is:Rs. 500
-[INFO] - [19-12-2026 16:57:10] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:57:11] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
-[INFO] - [19-12-2026 16:57:13] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:57:13] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:57:17] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:57:17] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCstarted
-[INFO] - [19-12-2026 16:57:17] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:57:18] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
-[INFO] - [19-12-2026 16:57:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
-[INFO] - [19-12-2026 16:57:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
-[INFO] - [19-12-2026 16:57:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'AutomationName'into element By.id: name
-[INFO] - [19-12-2026 16:57:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'test@gmail.com'into element By.id: email
-[INFO] - [19-12-2026 16:57:22] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Good job!'into element By.id: review
-[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: button-review
-[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: #review-section  span -Text: Thank you for your review.
-[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.pages.ProductDetailsPage] - actual review text is:Thank you for your review.
-[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:57:23] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCpassed
-[INFO] - [19-12-2026 16:57:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:57:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:57:29] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:57:29] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInstarted
-[INFO] - [19-12-2026 16:57:30] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:57:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
-[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:57:31] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:57:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: .modal-footer >button
-[INFO] - [19-12-2026 16:57:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Madame Top For Women']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Madame Top For Women']]//a[contains(@class,'add-to-cart')]
-[INFO] - [19-12-2026 16:57:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:57:33] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:57:33] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:57:34] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:57:36] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInpassed
-[INFO] - [19-12-2026 16:57:39] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:57:39] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:57:43] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:57:43] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInstarted
-[INFO] - [19-12-2026 16:57:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:57:45] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
-[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
-[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
-[INFO] - [19-12-2026 16:57:46] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
-[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInpassed
-[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:57:47] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:57:52] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:57:52] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductstarted
-[INFO] - [19-12-2026 16:57:52] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
-[INFO] - [19-12-2026 16:57:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
-[INFO] - [19-12-2026 16:57:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
-[INFO] - [19-12-2026 16:58:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
-[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Men Tshirt
-[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 400
-[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Men Tshirtactual price is:Rs. 400
-[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:58:03] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductpassed
-[INFO] - [19-12-2026 16:58:04] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:58:04] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:58:09] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:58:09] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseValidSignUpTCstarted
-[INFO] - [19-12-2026 16:58:10] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:58:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automation-teast'into element By.cssSelector: [data-qa="signup-name"]
-[INFO] - [19-12-2026 16:58:11] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688689447@gmail.com'into element By.cssSelector: [data-qa="signup-email"]
-[INFO] - [19-12-2026 16:58:13] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
-[INFO] - [19-12-2026 16:58:19] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.id: password
-[INFO] - [19-12-2026 16:58:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: 1from dropdownBy.id: days
-[INFO] - [19-12-2026 16:58:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: Novemberfrom dropdownBy.id: months
-[INFO] - [19-12-2026 16:58:40] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: 2000from dropdownBy.id: years
-[INFO] - [19-12-2026 16:58:43] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: newsletter
-[INFO] - [19-12-2026 16:58:45] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: optin
-[INFO] - [19-12-2026 16:58:48] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automation_firstName_'into element By.id: first_name
-[INFO] - [19-12-2026 16:58:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automation_lastName_'into element By.id: last_name
-[INFO] - [19-12-2026 16:58:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationCOmpany'into element By.id: company
-[INFO] - [19-12-2026 16:58:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationsAdd_'into element By.id: address1
-[INFO] - [19-12-2026 16:58:57] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationsAdd2'into element By.id: address2
-[INFO] - [19-12-2026 16:59:01] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: Canadafrom dropdownBy.id: country
-[INFO] - [19-12-2026 16:59:03] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automationcity'into element By.id: state
-[INFO] - [19-12-2026 16:59:09] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Cairo'into element By.id: city
-[INFO] - [19-12-2026 16:59:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'10000'into element By.id: zipcode
-[INFO] - [19-12-2026 16:59:10] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'123456789'into element By.id: mobile_number
-[INFO] - [19-12-2026 16:59:12] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
-[INFO] - [19-12-2026 16:59:14] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
-[INFO] - [19-12-2026 16:59:18] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:59:21] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseValidSignUpTCpassed
-[INFO] - [19-12-2026 16:59:23] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
-[INFO] - [19-12-2026 16:59:23] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
-[INFO] - [19-12-2026 16:59:27] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
-[INFO] - [19-12-2026 16:59:27] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyErrorMessageWhenAccountCreatedBeforestarted
-[INFO] - [19-12-2026 16:59:28] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@5a0d25ba
-[INFO] - [19-12-2026 16:59:28] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
-[INFO] - [19-12-2026 16:59:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automation-teast'into element By.cssSelector: [data-qa="signup-name"]
-[INFO] - [19-12-2026 16:59:36] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797688767675@gmail.com'into element By.cssSelector: [data-qa="signup-email"]
-[INFO] - [19-12-2026 16:59:41] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
-[INFO] - [19-12-2026 16:59:42] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .signup-form p -Text: Email Address already exist!
-[INFO] - [19-12-2026 16:59:42] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
-[INFO] - [19-12-2026 16:59:42] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyErrorMessageWhenAccountCreatedBeforepassed
-[INFO] - [19-12-2026 16:59:49] [main] [com.automationexercise.FileUtils] - Copied directory from G:\Practical Testing\automationexercise-selenium-framework\test-outputs\full-report\history to G:\Practical Testing\automationexercise-selenium-framework\test-outputs\allure-results\history
-[INFO] - [19-12-2026 16:59:52] [main] [com.automationexercise.FileUtils] - Renaming file test-outputs\reports\index.html to test-outputs\reports\AllureReport_1797688792897.html
-[INFO] - [19-12-2026 16:59:52] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test execution finished
+[INFO] - [21-12-2026 12:23:45] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:23:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797845020628@gmail.com'into element By.cssSelector: [data-qa="login-email"]
+[INFO] - [21-12-2026 12:23:56] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.cssSelector: [data-qa="login-password"]
+[INFO] - [21-12-2026 12:24:06] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [21-12-2026 12:24:07] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.tagName: b -Text: automation-test_Name
+[INFO] - [21-12-2026 12:24:07] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying userLabelName:automation-test_Name
+[INFO] - [21-12-2026 12:24:08] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [21-12-2026 12:24:09] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:24:09] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casevalidLoginTCpassed
+[INFO] - [21-12-2026 12:24:11] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:24:11] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:24:22] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:24:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCstarted
+[INFO] - [21-12-2026 12:24:25] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:24:28] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Blue Top'into element By.id: search_product
+[INFO] - [21-12-2026 12:24:33] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
+[INFO] - [21-12-2026 12:24:38] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Blue Top']]//div[@class='choose']//a
+[INFO] - [21-12-2026 12:24:40] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Blue Top
+[INFO] - [21-12-2026 12:24:41] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 500
+[INFO] - [21-12-2026 12:24:41] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Blue Topactual price is:Rs. 500
+[INFO] - [21-12-2026 12:24:41] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:24:41] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyProductDetailsTCpassed
+[INFO] - [21-12-2026 12:24:43] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:24:43] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:24:57] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:24:57] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCstarted
+[INFO] - [21-12-2026 12:24:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:25:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
+[INFO] - [21-12-2026 12:25:08] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
+[INFO] - [21-12-2026 12:25:15] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
+[INFO] - [21-12-2026 12:25:18] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'AutomationName'into element By.id: name
+[INFO] - [21-12-2026 12:25:22] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'test@gmail.com'into element By.id: email
+[INFO] - [21-12-2026 12:25:27] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Good job!'into element By.id: review
+[INFO] - [21-12-2026 12:25:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: button-review
+[INFO] - [21-12-2026 12:25:32] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: #review-section  span -Text: Thank you for your review.
+[INFO] - [21-12-2026 12:25:32] [main] [com.automationexercise.pages.ProductDetailsPage] - actual review text is:Thank you for your review.
+[INFO] - [21-12-2026 12:25:33] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:25:33] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyReviewMsgTCpassed
+[INFO] - [21-12-2026 12:25:34] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:25:34] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:25:45] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:25:45] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInstarted
+[INFO] - [21-12-2026 12:25:47] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:25:50] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
+[INFO] - [21-12-2026 12:25:50] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [21-12-2026 12:25:53] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [21-12-2026 12:25:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: .modal-footer >button
+[INFO] - [21-12-2026 12:25:57] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Madame Top For Women']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Madame Top For Women']]//a[contains(@class,'add-to-cart')]
+[INFO] - [21-12-2026 12:25:57] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:25:59] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [21-12-2026 12:25:59] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [21-12-2026 12:25:59] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:25:59] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddMultipleProductToTheCartWithoutLoggingInpassed
+[INFO] - [21-12-2026 12:26:00] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:26:00] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:26:14] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:26:14] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInstarted
+[INFO] - [21-12-2026 12:26:16] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:26:20] [main] [com.automationexercise.utils.actions.ElementsActions] - Hovered on By.xpath: //div[contains(@class,'single-products')][.//p[normalize-space()='Men Tshirt']] and clicked By.xpath: //div[contains(@class,'overlay-content')][.//p[normalize-space()='Men Tshirt']]//a[contains(@class,'add-to-cart')]
+[INFO] - [21-12-2026 12:26:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: 
+[INFO] - [21-12-2026 12:26:21] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .modal-body > p -Text: Your product has been added to cart.
+[INFO] - [21-12-2026 12:26:21] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [21-12-2026 12:26:22] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:26:22] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseaddProductToTheCartWithoutLoggingInpassed
+[INFO] - [21-12-2026 12:26:23] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:26:23] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:26:40] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:26:40] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductstarted
+[INFO] - [21-12-2026 12:26:43] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/products
+[INFO] - [21-12-2026 12:26:45] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Men Tshirt'into element By.id: search_product
+[INFO] - [21-12-2026 12:26:51] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: submit_search
+[INFO] - [21-12-2026 12:26:59] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.xpath: //div[contains(@class,'product-image-wrapper')][.//p[normalize-space()='Men Tshirt']]//div[@class='choose']//a
+[INFO] - [21-12-2026 12:27:00] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > h2 -Text: Men Tshirt
+[INFO] - [21-12-2026 12:27:02] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .product-information > span > span -Text: Rs. 400
+[INFO] - [21-12-2026 12:27:02] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name is:Men Tshirtactual price is:Rs. 400
+[INFO] - [21-12-2026 12:27:02] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:27:02] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test casesearchForProductpassed
+[INFO] - [21-12-2026 12:27:03] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:27:03] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:27:18] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:27:18] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseValidSignUpTCstarted
+[INFO] - [21-12-2026 12:27:21] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:27:25] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automation-teast'into element By.cssSelector: [data-qa="signup-name"]
+[INFO] - [21-12-2026 12:27:31] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797845238684@gmail.com'into element By.cssSelector: [data-qa="signup-email"]
+[INFO] - [21-12-2026 12:27:39] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [21-12-2026 12:27:44] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'12345!3'into element By.id: password
+[INFO] - [21-12-2026 12:27:50] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: 1from dropdownBy.id: days
+[INFO] - [21-12-2026 12:27:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: Novemberfrom dropdownBy.id: months
+[INFO] - [21-12-2026 12:27:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: 2000from dropdownBy.id: years
+[INFO] - [21-12-2026 12:27:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: newsletter
+[INFO] - [21-12-2026 12:27:52] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.id: optin
+[INFO] - [21-12-2026 12:27:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automation_firstName_'into element By.id: first_name
+[INFO] - [21-12-2026 12:27:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automation_lastName_'into element By.id: last_name
+[INFO] - [21-12-2026 12:27:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationCOmpany'into element By.id: company
+[INFO] - [21-12-2026 12:27:53] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationsAdd_'into element By.id: address1
+[INFO] - [21-12-2026 12:27:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationsAdd2'into element By.id: address2
+[INFO] - [21-12-2026 12:27:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Selected value: Canadafrom dropdownBy.id: country
+[INFO] - [21-12-2026 12:27:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Automationcity'into element By.id: state
+[INFO] - [21-12-2026 12:27:54] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'Cairo'into element By.id: city
+[INFO] - [21-12-2026 12:27:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'10000'into element By.id: zipcode
+[INFO] - [21-12-2026 12:27:55] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'123456789'into element By.id: mobile_number
+[INFO] - [21-12-2026 12:27:58] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
+[INFO] - [21-12-2026 12:27:59] [main] [com.automationexercise.apis.UserManagementAPI] - {"responseCode": 200, "message": "Account deleted!"}
+[INFO] - [21-12-2026 12:27:59] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:27:59] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseValidSignUpTCpassed
+[INFO] - [21-12-2026 12:28:01] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with this browser: Edge
+[INFO] - [21-12-2026 12:28:01] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [21-12-2026 12:28:10] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com
+[INFO] - [21-12-2026 12:28:10] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyErrorMessageWhenAccountCreatedBeforestarted
+[INFO] - [21-12-2026 12:28:11] [main] [com.automationexercise.apis.UserManagementAPI] - io.restassured.internal.RestAssuredResponseImpl@482b6e57
+[INFO] - [21-12-2026 12:28:12] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigating to URL: https://automationexercise.com/login
+[INFO] - [21-12-2026 12:28:16] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automation-teast'into element By.cssSelector: [data-qa="signup-name"]
+[INFO] - [21-12-2026 12:28:22] [main] [com.automationexercise.utils.actions.ElementsActions] - Typed Text'automationtest4_1797845290679@gmail.com'into element By.cssSelector: [data-qa="signup-email"]
+[INFO] - [21-12-2026 12:28:29] [main] [com.automationexercise.utils.actions.ElementsActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [21-12-2026 12:28:30] [main] [com.automationexercise.utils.actions.ElementsActions] - Retrieved text from element: By.cssSelector: .signup-form p -Text: Email Address already exist!
+[INFO] - [21-12-2026 12:28:30] [main] [com.automationexercise.media.ScreenshotsManager] - Capturing Screenshot Succeeded
+[INFO] - [21-12-2026 12:28:31] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test caseverifyErrorMessageWhenAccountCreatedBeforepassed
+[INFO] - [21-12-2026 12:28:44] [main] [com.automationexercise.FileUtils] - Copied directory from G:\Practical Testing\automationexercise-selenium-framework\test-outputs\full-report\history to G:\Practical Testing\automationexercise-selenium-framework\test-outputs\allure-results\history
+[INFO] - [21-12-2026 12:28:48] [main] [com.automationexercise.FileUtils] - Renaming file test-outputs\reports\index.html to test-outputs\reports\AllureReport_1797845328808.html
+[INFO] - [21-12-2026 12:28:48] [main] [com.automationexercise.customelisteners.TestNGListeners] - Test execution finished
