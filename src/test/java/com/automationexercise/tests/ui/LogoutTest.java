@@ -53,7 +53,7 @@ public class LogoutTest extends BaseTest {
     @Test(dependsOnMethods = {"loginToAccount","registerNewAccount"})
     @Description("Logout from the account")
     public void logoutTC(){
-    new LogoutPage(driver).clickLogout().clickLogout();
+        new LogoutPage(driver).clickLogout().verifyLogoutRedirect();
 
     }
 
