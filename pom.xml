@@ -26,6 +26,7 @@
                 <version>3.5.3</version>
                 <configuration>
                     <argLine>
+                        --add-opens java.base/java.lang=ALL-UNNAMED
                         -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
                     </argLine>
                 </configuration>
