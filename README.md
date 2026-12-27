@@ -76,13 +76,15 @@ mvn clean test -DbrowserType="Chrome"
 📊 The HTML report is saved in `test-outputs/reports/`.
 
 ---
+## 📊 Sample Allure Report
+<img width="1904" height="861" alt="image" src="https://github.com/user-attachments/assets/8fc41662-3612-4942-adff-2002c394720c" />
+
 
 ## 🚀 Planned
 
-- [ ] Logout tests
 - [ ] Invoice download tests
 - [ ] Billing address check
-- [ ] Allure screenshot in this README
+
 
 ---
 
