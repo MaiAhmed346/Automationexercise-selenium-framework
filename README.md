@@ -26,6 +26,7 @@ UI test automation framework for the [Automation Exercise](https://automationexe
 - ✅ Sign up with a new email
 - ✅ Sign up with an existing email (error message)
 - ✅ Valid and invalid login
+-  ✅ User logout validation
 
 ### 🔹 2. Products
 - 🔍 Product search
